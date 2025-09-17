@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Simulacro_Parcial_II</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="layout">
+    <section class="view section visual">
+      <div class="toolbar">
+        <div class="toolbar-left">
+          <h2>Visualización</h2>
+        </div>
+        <div class="toolbar-right">
+          <button type="button" id="btnShowAll">Ver todos los dioses</button>
+          <button type="button" id="btnShowNameDomain">Ver solo nombre y dominio</button>
+          <h3>Filtrar por atributo:</h3>
+          <input type="text" id="attrInput" placeholder="Atributo">
+          <button type="button" id="btnShowAttr">Buscar</button>
+        </div>
+      </div>
+      <br>
+      <h2>Lista de Dioses</h2>
+      <ul id="godsList" class="list-vertical"></ul>
+    </section>
+
+    <div class="forms-stack">
+      <section class="view section forms">
+        <h2>Agregar Dios</h2>
+        <div class="formBlock">
+          <form id="addGodForm" class="form-grid">
+            <input type="text" id="nameAdd" placeholder="Nombre">
+            <input type="text" id="domainAdd" placeholder="Dominio">
+            <input type="text" id="simbolAdd" placeholder="Simbolo">
+            <input type="text" id="powerLevelAdd" placeholder="Nivel de poder">
+            <input type="text" id="cityAdd" placeholder="Ciudad">
+            <button type="submit">Agregar Dios</button>
+          </form>
+        </div>
+      </section>
+
+      <section class="view section forms">
+        <h2>Editar Dios</h2>
+        <div class="formBlock">
+          <form id="editGodForm" class="form-grid">
+            <input type="text" id="idEdit" placeholder="Id">
+            <input type="text" id="nameEdit" placeholder="Nombre">
+            <input type="text" id="domainEdit" placeholder="Dominio">
+            <input type="text" id="simbolEdit" placeholder="Simbolo">
+            <input type="text" id="powerLevelEdit" placeholder="Nivel de poder">
+            <input type="text" id="cityEdit" placeholder="Ciudad">
+            <button type="submit">Editar Dios</button>
+          </form>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  <footer>Página hecha por <a href="https://www.instagram.com/pepolucho/">@pepolucho</a></footer>
+</body>
+</html>

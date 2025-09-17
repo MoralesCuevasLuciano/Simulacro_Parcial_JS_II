@@ -1,0 +1,52 @@
+Simulacro II de 1° Parcial
+
+En este examen deberás crear un proyecto web desde cero. El proyecto debe contar con:
+
+Un archivo index.html (con HTML semántico).
+
+Un archivo styles.css (con estilos claros y utilizando Flexbox o CSS Grid).
+
+Un archivo script.js (para la lógica de la aplicación).
+
+Además, deberás trabajar con json-server, cargando inicialmente los siguientes datos:
+Link aquí
+
+El objetivo es construir una aplicación que permita visualizar, agregar, modificar y eliminar dioses griegos, mostrando todos los cambios inmediatamente en el HTML sin recargar la página.
+
+Puntos a cumplir:
+
+(10 puntos) Crear la estructura básica del proyecto:
+
+HTML semántico bien organizado.
+
+Un diseño claro con styles.css, utilizando Flexbox o Grid para organizar la información.
+
+(10 puntos) Implementar la operación GET: Mostrar en la página la lista de dioses almacenados en el servidor al cargar la aplicación. Al momento de mostrar, se debe asignar a cada elemento la clase CSS correspondiente:
+
+Si el poder es ≥ 95 → clase “supremo”
+
+Si el poder es entre 85 y 94 → clase “poderoso”
+
+Si el poder es entre 50 y 84 → clase “normal”
+
+Si el poder es < 50 → clase “débil”
+
+Si el poder es ≥ 9000 → clase “legendario”
+
+(15 puntos) Implementar la operación POST: Al enviar un formulario, se debe agregar un nuevo Dios al servidor y visualizarlo inmediatamente en el HTML. Validar que los campos no estén vacíos antes de enviar.
+
+(15 puntos) Implementar la operación PUT: Al presionar un botón “Editar” en un Dios, los datos de ese Dios deben rellenar automáticamente el formulario para poder modificarlos. Al guardar, se debe enviar la actualización al servidor y reflejarse inmediatamente en pantalla.
+
+(10 puntos) Implementar la operación DELETE: Incluir un botón “Eliminar” en cada Dios que permita borrar uno de ellos de la lista y del HTML.
+
+(15 puntos) Implementar un botón que permita traer todos los Dioses, pero solo visualizando su nombre y dominio.
+
+(15 puntos) Implementar un input que permita ingresar una palabra para elegir un atributo específico, y se muestre un listado de SOLO esos atributos. En caso de haber ingresado una palabra no correspondiente a algún atributo, notificarlo al usuario.
+
+Requisitos obligatorios
+
+Para cada petición HTTP se debe usar fetch con async/await.
+
+Todos los cambios deben reflejarse en el DOM sin recargar manualmente la página.
+
+La nota máxima alcanzable sin Flexbox o CSS Grid será 8 puntos. El uso correcto de estas herramientas habilitará hasta 10 puntos.

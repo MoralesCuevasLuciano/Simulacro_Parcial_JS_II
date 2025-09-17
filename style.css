@@ -1,0 +1,159 @@
+/* Reset + defaults sanos */
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+html, body, h1, h2, h3, h4, h5, h6, p, ul, ol, figure { margin: 0; padding: 0; }
+
+body {
+    min-height: 100dvh;
+    background: #000 url("img/background.jpg") center / cover no-repeat fixed;
+    display: flex;
+    flex-direction: column;
+  }
+
+.layout {
+  width: min(1200px, 100% - 4rem);
+  margin-inline: auto;
+  display: grid;
+  grid-template-columns: 1.2fr 1fr; /* columna amplia + lateral */
+  gap: 1.5rem;
+  align-items: start;
+}
+
+/* Columna izquierda/derecha explícitas (por si hace falta apuntar estilos) */
+.visual { grid-column: 1; }
+.forms { grid-column: 2; }
+
+/* Stack de formularios (espacio mínimo y consistente) */
+.forms-stack {
+  grid-column: 2;
+  display: grid;
+  gap: .5rem; /* espacio muy leve entre secciones */
+}
+
+/* Cada bloque/section */
+.section {
+  background: rgba(255,255,255,.85);
+  border: 1px solid #e6e6ea;
+  border-radius: 12px;
+  padding: 1rem 1.25rem;
+  backdrop-filter: blur(2px);
+}
+
+/* Si tenés más de 2 secciones en la columna izquierda, agrupalas en una grilla */
+.stack-grid {
+  display: grid;
+  gap: 1.25rem;
+}
+
+/* Barra de controles de cada sección (títulos, botones, filtros) */
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: .75rem;
+  margin-bottom: .75rem;
+  flex-wrap: wrap;
+}
+
+/* Formularios: dos columnas label + campo (desktop) */
+.form-grid {
+  display: grid;
+  gap: .75rem 1rem;
+  grid-template-columns: 140px 1fr;
+}
+.form-grid > label { align-self: center; }
+
+/* Listados de dioses en tarjetas (Grid) */
+.list-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(3, 1fr); /* desktop */
+}
+.card {
+  background: #fff;
+  border: 1px solid #e6e6ea;
+  border-radius: 10px;
+  padding: .9rem;
+}
+
+/* Listado vertical para dioses */
+.list-vertical { display: grid; gap: .75rem; grid-template-columns: 1fr; }
+
+/* Ítem base del listado */
+.list-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: .75rem;
+  padding: .75rem 1rem;
+  border: 1px solid #e6e6ea;
+  border-radius: 10px;
+  background: rgba(255,255,255,.9);
+}
+
+/* Botón eliminar (rojo) */
+.btn-danger {
+  background: #dc2626;
+  color: #fff;
+  border: none;
+  padding: .45rem .8rem;
+  border-radius: .5rem;
+  cursor: pointer;
+}
+.btn-danger:hover { background: #b91c1c; }
+.btn-danger:active { transform: translateY(1px); }
+
+/* Botón editar (azul) */
+.btn-edit {
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  padding: .45rem .8rem;
+  border-radius: .5rem;
+  cursor: pointer;
+}
+.btn-edit:hover { background: #1d4ed8; }
+.btn-edit:active { transform: translateY(1px); }
+
+/* Fondo por categoría (suave) */
+.list-item.supremo    { background: #4f46e510; border-color: #4f46e555; }
+.list-item.poderoso   { background: #2563eb10; border-color: #2563eb55; }
+.list-item.normal     { background: #10b98110; border-color: #10b98155; }
+.list-item.débil      { background: #f59e0b10; border-color: #f59e0b55; }
+.list-item.legendario { background: #7c3aed10; border-color: #7c3aed55; }
+
+/* Etiquetas por poder (colores suaves) */
+.supremo { border-left: 6px solid #4f46e5; }
+.poderoso { border-left: 6px solid #2563eb; }
+.normal { border-left: 6px solid #10b981; }
+.débil { border-left: 6px solid #f59e0b; }
+.legendario { border-left: 6px solid #7c3aed; }
+
+/* Ajustes responsivos básicos (por si achicás viewport) */
+@media (max-width: 1100px) {
+  .list-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 820px) {
+  .layout { grid-template-columns: 1fr; }
+  .form-grid { grid-template-columns: 1fr; }
+  .list-grid { grid-template-columns: 1fr; }
+}
+
+footer {
+    background: #000;
+    color: #fff;
+    text-align: center;
+    padding: 12px 0;
+    margin-top: auto;
+}
+  
+footer a {
+    color: #fff;    
+    text-decoration: none;
+}
+  
+footer a:hover {
+    text-decoration: underline;
+}
